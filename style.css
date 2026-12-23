@@ -214,3 +214,65 @@ body {
   .sidebar, .card, .project-card, .kpi-card, .skill-cluster { background: #fff; color: #111; border-color: #cbd5e1; box-shadow: none; transform: none; }
   .cluster-tags span { background: #f8fafc; color: #1e293b; border-color: #cbd5e1; }
 }
+
+.mindset-lead {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: 1.15rem;
+  max-width: 78ch;
+}
+
+.mindset-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.mindset-item {
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 10px;
+  padding: 1rem;
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.mindset-item:hover {
+  border-color: rgba(0, 242, 254, 0.3);
+  transform: translateY(-2px);
+}
+
+.mindset-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 0.45rem;
+}
+
+.mindset-head i {
+  color: var(--accent-cyan);
+  font-size: 0.95rem;
+  flex-shrink: 0;
+}
+
+.mindset-head h3 {
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.mindset-item p {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+@media print {
+  .mindset-item {
+    background: #fff;
+    border-color: #cbd5e1;
+    transform: none;
+    break-inside: avoid;
+  }
+}
