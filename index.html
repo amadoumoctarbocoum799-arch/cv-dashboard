@@ -16,7 +16,12 @@
 .edu-main{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.25rem}
 .edu-main .edu-item{margin:0}
 .edu-main .edu-details li{font-size:.8rem}
-.summary-text{max-width:75ch}
+.summary-text {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
+  max-width: none;
+}
 .project-card:hover{transform:none}
 .scan-line{display:none}
 :focus-visible{outline:2px solid var(--accent-cyan);outline-offset:3px}
